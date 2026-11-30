@@ -1,0 +1,47 @@
+,importance
+numeric__tenure,0.22044408672178334
+numeric__MonthlyCharges,0.1745423124395289
+numeric__TotalCharges,0.14600194558323146
+categorical__Contract_Month-to-month,0.14527918685621305
+categorical__Contract_Two year,0.1117780624791125
+categorical__InternetService_Fiber optic,0.03445111138806091
+categorical__InternetService_DSL,0.02991131834947553
+categorical__PaymentMethod_Electronic check,0.024803475511365244
+categorical__OnlineSecurity_No,0.02476280255306454
+categorical__PhoneService_No,0.014756456722984758
+categorical__PaperlessBilling_Yes,0.01070113775290372
+categorical__StreamingMovies_Yes,0.009805944824580073
+categorical__MultipleLines_Yes,0.008373562266881142
+categorical__Contract_One year,0.00800298527664193
+categorical__TechSupport_Yes,0.007157416741994838
+categorical__PhoneService_Yes,0.006770805804430593
+categorical__StreamingMovies_No,0.004651861775110209
+categorical__StreamingTV_Yes,0.004277910318161556
+categorical__OnlineSecurity_Yes,0.0029825285874437017
+categorical__SeniorCitizen_0,0.002935892441012558
+categorical__Dependents_No,0.002808413801132197
+categorical__gender_Male,0.0019929189134156007
+categorical__TechSupport_No,0.001637680266713562
+categorical__PaperlessBilling_No,0.0011701826247578393
+categorical__PaymentMethod_Bank transfer (automatic),0.0
+categorical__PaymentMethod_Credit card (automatic),0.0
+categorical__StreamingMovies_No internet service,0.0
+categorical__StreamingTV_No internet service,0.0
+categorical__StreamingTV_No,0.0
+categorical__OnlineBackup_No internet service,0.0
+categorical__TechSupport_No internet service,0.0
+categorical__DeviceProtection_Yes,0.0
+categorical__DeviceProtection_No internet service,0.0
+categorical__DeviceProtection_No,0.0
+categorical__OnlineBackup_Yes,0.0
+categorical__OnlineBackup_No,0.0
+categorical__OnlineSecurity_No internet service,0.0
+categorical__InternetService_No,0.0
+categorical__MultipleLines_No phone service,0.0
+categorical__MultipleLines_No,0.0
+categorical__Dependents_Yes,0.0
+categorical__Partner_Yes,0.0
+categorical__Partner_No,0.0
+categorical__SeniorCitizen_1,0.0
+categorical__gender_Female,0.0
+categorical__PaymentMethod_Mailed check,0.0

@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ChurnGuard local data, model, and row-level results
+/dataset/
+/models/
+/reports/holdout_scores.csv
+/churnguard-test-*/
+.env.*
+.DS_Store
+*.tmp
+*.swp
